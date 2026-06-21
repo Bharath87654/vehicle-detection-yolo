@@ -1,0 +1,19 @@
+# Ignore python virtual environments
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Ignore massive model weight binaries
+weights/
+*.pt
+*.engine
+
+# Ignore raw data and video outputs
+data/input/
+data/output/
+runs/
+
+# Ignore IDE specific files
+.idea/
+.vscode/

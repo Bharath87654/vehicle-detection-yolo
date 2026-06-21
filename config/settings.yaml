@@ -1,0 +1,8 @@
+model:
+  weights_path: "weights/yolov8s.pt"  # Switched to Small for massive FPS gains
+  conf_threshold: 0.30               # Clean balance for clear detections
+  iou_threshold: 0.45                # Eliminates duplicate overlapping boxes
+  device: "cuda:0"
+
+pipeline:
+  target_classes: [2, 3, 5, 7]       # COCO standard: car, motorcycle, bus, truck
